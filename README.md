@@ -8,7 +8,7 @@ A partir de la información obtenida, se realiza el reconocimiento de tres gesto
 - Signo de dislike
 - Signo de paz
 
-El reconocimiento se implementa mediante condiciones sencillas basadas en la posición de determinados landmarks. Para ello, se comparan sus coordenadas en los distintos ejes con el fin de identificar cuál de los tres gestos se está realizando.
+El reconocimiento se implementa mediante condiciones sencillas basadas en la posición de determinados landmarks. Para ello, se comparan sus coordenadas en el eje Y con el fin de identificar cuál de los tres gestos se está realizando.
 
 Una vez reconocido un gesto, el programa muestra una imagen predeterminada que corresponde al signo identificado.
 
@@ -23,4 +23,6 @@ A continuación, se muestran algunas capturas de pantalla del funcionamiento del
 ### Signo de paz - Ejecución
 ![signo de paz en ejecución](/img/capturas_ejecucion/paz.png)
 
-Por último, en `requirements.txt` se encuentran las dependencias necesarias para la correcta ejecución del proyecto, además, se agrega la tarea de Google Mediapipe como el archivo `hand-landmarker.task`.
+Las imagenes que se muestran en la ejecución son almacenadas en la carpeta `img/gestos/`.
+
+Por último, en `requirements.txt` se encuentran las dependencias necesarias para la correcta ejecución del proyecto, además, se agrega la tarea de Google MediaPipe como el archivo `hand-landmarker.task`
