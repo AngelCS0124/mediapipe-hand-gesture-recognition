@@ -23,6 +23,6 @@ A continuación, se muestran algunas capturas de pantalla del funcionamiento del
 ### Signo de paz - Ejecución
 ![signo de paz en ejecución](/img/capturas_ejecucion/paz.png)
 
-Las imagenes que se muestran en la ejecución son almacenadas en la carpeta `img/gestos/`.
+Las imagenes que se muestran en la ejecución son almacenadas en el directorio `img/gestos/`, presente tambien en este repositorio.
 
 Por último, en `requirements.txt` se encuentran las dependencias necesarias para la correcta ejecución del proyecto, además, se agrega la tarea de Google MediaPipe como el archivo `hand-landmarker.task`
