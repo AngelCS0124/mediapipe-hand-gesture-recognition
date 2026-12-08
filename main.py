@@ -99,19 +99,19 @@ with vision.HandLandmarker.create_from_options(options) as landmarker:
             thumb_mcp_y = (result.hand_landmarks[0][2].y) * h
 
             if (pulgar_arriba()):
-                img = cv.imread("img/gato-like.jpg")
+                img = cv.imread("img/gestos/gato-like.jpg")
                 if img is None:
                     sys.exit("Could not read the image.")
                 r_img = cv.resize(img, (300, 300))
                 cv.imshow("Ventana", r_img)
             elif (pulgar_abajo()):
-                img = cv.imread("img/rocky-like.jpg")
+                img = cv.imread("img/gestos/rocky-like.jpg")
                 if img is None:
                     sys.exit("Could not read the image.")
                 r_img = cv.resize(img, (300, 300))
                 cv.imshow("Ventana", r_img)
             elif (signo_de_paz()):
-                img = cv.imread("img/rocky-peace.jpg")
+                img = cv.imread("img/gestos/rocky-peace.jpg")
                 if img is None:
                     sys.exit("Could not read the image.")
                 r_img = cv.resize(img, (300, 300))
