@@ -14,3 +14,13 @@ Una vez reconocido un gesto, el programa muestra una imagen predeterminada que c
 
 A continuación, se muestran algunas capturas de pantalla del funcionamiento del programa y de los tres gestos reconocidos.
 
+### Signo de like - Ejecución
+![signo de like en ejecución](/img/capturas_ejecucion/like.png)
+
+### Signo de dislike - Ejecución
+![signo de dislike en ejecución](/img/capturas_ejecucion/dislike.png)
+
+### Signo de paz - Ejecución
+![signo de paz en ejecución](/img/capturas_ejecucion/paz.png)
+
+Por último, en `requirements.txt` se encuentran las dependencias necesarias para la correcta ejecución del proyecto, además, se agrega la tarea de Google Mediapipe como el archivo `hand-landmarker.task`.
